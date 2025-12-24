@@ -1,0 +1,10 @@
+docente_biologia@gmail.miembro
+docente_psicologia@gmail.miembro
+docente_Historia@gmail.miembro
+docente_razonamiento@gmail.miembro
+docente_fisica@gmail.miembro
+docente_matematicas@gmail.miembro
+docente_anatomia@gmail.miembro
+Secretaria_Josefina_Mamani@gmail.secret
+Auxiliar_Paola_fernandez@gmail.miembro
+Docente_Pedrito@gmail.miembro

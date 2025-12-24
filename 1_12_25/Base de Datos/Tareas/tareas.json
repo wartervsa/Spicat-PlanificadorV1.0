@@ -1,0 +1,68 @@
+[
+  {
+    "tarea": "Subir 5 videos",
+    "responsable": "Marketing",
+    "nombre": "Andres Silva",
+    "estado": "En Proceso",
+    "fecha": "28/11/2025",
+    "prioridad": "Alta ",
+    "fueVista": false,
+    "workspace": "Marketing",
+    "elemento": "Tik tok"
+  },
+  {
+    "tarea": "Asegurarse de que lleguen las notificaciones correctamente",
+    "responsable": "Docente",
+    "nombre": "Javier Ramos",
+    "estado": "Completado",
+    "fecha": "01/12/2025",
+    "prioridad": "Alta ",
+    "fueVista": false,
+    "workspace": "Docentes",
+    "elemento": "Biologia"
+  },
+  {
+    "tarea": "Tareaaaaaaaaaaaaaaaaaaaaaaaaa Largaaaaaaaaaaaaaa",
+    "responsable": "Marketing",
+    "nombre": "Camila Morales",
+    "estado": "Pendiente",
+    "fecha": "02/12/2025",
+    "prioridad": "Alta ",
+    "fueVista": false,
+    "workspace": "Marketing",
+    "elemento": "Facebook"
+  },
+  {
+    "tarea": "Tarea completada1.0",
+    "responsable": "Marketing",
+    "nombre": "Camila Morales",
+    "estado": "Completado",
+    "fecha": "02/12/2025",
+    "prioridad": "Alta ",
+    "fueVista": false,
+    "workspace": "Marketing",
+    "elemento": "Tik tok"
+  },
+  {
+    "tarea": "Tarea completada y asignada 2.0",
+    "responsable": "Marketing",
+    "nombre": "Camila Morales",
+    "estado": "Completado",
+    "fecha": "02/12/2025",
+    "prioridad": "Alta ",
+    "fueVista": false,
+    "workspace": "Marketing",
+    "elemento": "Tik tok"
+  },
+  {
+    "tarea": "Tarea 3.000000000Aplic",
+    "responsable": "Marketing",
+    "nombre": "Camila Morales",
+    "estado": "En Proceso",
+    "fecha": "03/12/2025",
+    "prioridad": "Alta ",
+    "fueVista": false,
+    "workspace": "Marketing",
+    "elemento": "Tik tok"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "tarea": "Subir promociones",
+    "responsable": "Tester",
+    "nombre": "Test",
+    "estado": "En Proceso",
+    "fecha": "22/11/2025",
+    "prioridad": "Media",
+    "fueVista": false
+  },
+  {
+    "tarea": "Ayudar con la entrega de examenes",
+    "responsable": "Tester",
+    "nombre": "Test",
+    "estado": "Completada",
+    "fecha": "21/11/2025",
+    "prioridad": "Media",
+    "fueVista": false
+  },
+  {
+    "tarea": "Reunion todo el personal",
+    "responsable": "Tester",
+    "nombre": "Test",
+    "estado": "Completada",
+    "fecha": "23/11/2025",
+    "prioridad": "Media",
+    "fueVista": false
+  },
+  {
+    "tarea": "Dar examen al aula 2b",
+    "responsable": "Tester",
+    "nombre": "Test",
+    "estado": "En Proceso",
+    "fecha": "24/11/2025",
+    "prioridad": "Media",
+    "fueVista": false
+  },
+  {
+    "tarea": "Enviar tareas - 5 paginas del libro",
+    "responsable": "Tester",
+    "nombre": "Test",
+    "estado": "Completada",
+    "fecha": "26/11/2025",
+    "prioridad": "Media",
+    "fueVista": false
+  }
+]
